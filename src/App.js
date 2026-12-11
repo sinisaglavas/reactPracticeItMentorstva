@@ -2,8 +2,6 @@ import './style.css'
 import Products from './Components/Products'
 import React, { useState } from "react";
 
-let name = 'Sinisa'; // ova varijabla vise ne radi posle uvodjenja stejta (useState)
-
 function clickOnButton() {
     console.log('Works');
 }
